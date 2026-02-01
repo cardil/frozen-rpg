@@ -338,6 +338,87 @@
             color: #9c27b0;
         }
         
+        /* TRACKER PUNKTÓW ODWAGI */
+        .courage-tracker {
+            background: white;
+            border: 3px solid #ff9800;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 600px;
+        }
+        
+        .courage-title {
+            font-weight: bold;
+            color: #ff9800;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-align: center;
+        }
+        
+        .courage-subtitle {
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .courage-boxes {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 8px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .courage-box {
+            aspect-ratio: 1;
+            border: 3px solid #ff9800;
+            border-radius: 8px;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            color: #ff9800;
+        }
+        
+        .courage-uses {
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff3e0;
+            border-radius: 10px;
+        }
+        
+        .courage-uses-title {
+            font-weight: bold;
+            color: #ff9800;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .courage-use-item {
+            padding: 8px;
+            margin-bottom: 5px;
+            background: white;
+            border-left: 4px solid #ff9800;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        
+        .courage-cost {
+            display: inline-block;
+            background: #ff9800;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        
         /* PASKI DO WYCIĘCIA */
         .cutout-section {
             margin-top: 30px;
@@ -770,6 +851,57 @@
                 </div>
                 <div class="special-action-description">
                     _________________________________________________________________
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STRONA 4: TRACKER PUNKTÓW ODWAGI DLA DRUŻYNY -->
+    <div class="page">
+        <div class="courage-tracker">
+            <div class="courage-title">🌟 PUNKTY ODWAGI DRUŻYNY 🌟</div>
+            <div class="courage-subtitle">Wspólna pula dla całej drużyny - zamaluj żeton po zdobyciu Punktu Odwagi</div>
+            
+            <div class="courage-boxes">
+                <div class="courage-box">1</div>
+                <div class="courage-box">2</div>
+                <div class="courage-box">3</div>
+                <div class="courage-box">4</div>
+                <div class="courage-box">5</div>
+                <div class="courage-box">6</div>
+                <div class="courage-box">7</div>
+                <div class="courage-box">8</div>
+                <div class="courage-box">9</div>
+                <div class="courage-box">10</div>
+            </div>
+            
+            <div class="courage-uses">
+                <div class="courage-uses-title">💪 Jak wydać Punkty Odwagi:</div>
+                
+                <div class="courage-use-item">
+                    <span class="courage-cost">1 PO</span>
+                    <strong>Ponów nieudany rzut</strong> - Jeden gracz może rzucić ponownie kostką
+                </div>
+                
+                <div class="courage-use-item">
+                    <span class="courage-cost">2 PO</span>
+                    <strong>Wylecz ranę</strong> - Jedna postać odzyskuje 1k10 Punktów Życia
+                </div>
+                
+                <div class="courage-use-item">
+                    <span class="courage-cost">3 PO</span>
+                    <strong>Bonus dla wszystkich</strong> - Wszyscy gracze dostają +2 do następnego rzutu
+                </div>
+            </div>
+            
+            <div style="margin-top: 20px; padding: 15px; background: #e3f2fd; border-radius: 10px; border-left: 4px solid #2196f3;">
+                <div style="font-weight: bold; color: #1976d2; margin-bottom: 8px;">📝 Jak zdobyć Punkty Odwagi:</div>
+                <div style="font-size: 13px; color: #555; line-height: 1.6;">
+                    • Szczególnie heroiczny czyn<br>
+                    • Kreatywne rozwiązanie problemu<br>
+                    • Poświęcenie się dla drużyny<br>
+                    • Pokonanie trudnego wroga bez strat<br>
+                    • Ukończenie etapu przygody
                 </div>
             </div>
         </div>
