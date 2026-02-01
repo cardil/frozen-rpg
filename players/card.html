@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karta Postaci - Frozen RPG</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f0f8ff;
+        }
+        
+        .page {
+            width: 210mm;
+            height: 297mm;
+            margin: 0 auto 30px;
+            page-break-after: always;
+        }
+        
+        .character-card {
+            background: linear-gradient(135deg, #ffffff 0%, #e8f4f8 100%);
+            border: 4px solid #4a90a4;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+            height: calc(100% - 48px);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .character-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .card-header {
+            display: grid;
+            grid-template-columns: 1fr 140px;
+            gap: 15px;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #4a90a4;
+            padding-bottom: 12px;
+        }
+        
+        .character-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .character-portrait {
+            border: 3px solid #4a90a4;
+            border-radius: 10px;
+            background: white;
+            min-height: 140px;
+            position: relative;
+            padding: 15px 8px 8px 8px;
+        }
+        
+        .portrait-label {
+            position: absolute;
+            top: 2px;
+            left: 5px;
+            font-size: 9px;
+            color: #999;
+            text-transform: uppercase;
+        }
+        
+        .portrait-area {
+            width: 100%;
+            height: 100%;
+            background: white;
+        }
+        
+        .fill-in-field {
+            min-height: 40px;
+            border: 2px solid #333;
+            border-radius: 5px;
+            background: white;
+            padding: 5px 10px;
+            position: relative;
+        }
+        
+        .field-label {
+            position: absolute;
+            top: 2px;
+            left: 5px;
+            font-size: 9px;
+            color: #999;
+            text-transform: uppercase;
+        }
+        
+        .character-name {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 0 8px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #333;
+            padding-top: 12px;
+        }
+        
+        .character-title {
+            font-size: 14px;
+            font-style: italic;
+            color: #555;
+            margin: 0;
+            padding-top: 12px;
+        }
+        
+        .stats-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        
+        .stat-box {
+            background: white;
+            border: 2px solid #333;
+            border-radius: 10px;
+            padding: 12px;
+            text-align: center;
+        }
+        
+        .stat-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #666;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        
+        .stat-value-field {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            min-height: 38px;
+            border-bottom: 3px solid #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .stat-formula {
+            font-size: 10px;
+            color: #888;
+            margin-top: 5px;
+        }
+        
+        .skills-section {
+            margin-bottom: 15px;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+            padding-bottom: 4px;
+            border-bottom: 2px solid #ddd;
+        }
+        
+        .skill-slot {
+            background: white;
+            border: 2px dashed #4fc3f7;
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            min-height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ccc;
+            font-style: italic;
+            font-size: 12px;
+        }
+        
+        .special-action-slot {
+            background: linear-gradient(135deg, #fff9e6 0%, #fffbf0 100%);
+            border: 3px dashed #daa520;
+            border-radius: 10px;
+            padding: 12px;
+            margin-top: 12px;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ccc;
+            font-style: italic;
+            font-size: 12px;
+        }
+        
+        /* TRACKER ZRANIEŃ */
+        .wounds-tracker {
+            background: white;
+            border: 3px solid #e74c3c;
+            border-radius: 10px;
+            padding: 12px;
+            margin-top: 12px;
+        }
+        
+        .wounds-title {
+            font-weight: bold;
+            color: #e74c3c;
+            margin-bottom: 3px;
+            font-size: 13px;
+            text-align: center;
+        }
+        
+        .wounds-subtitle {
+            font-size: 9px;
+            color: #999;
+            text-align: center;
+            margin-bottom: 8px;
+            font-style: italic;
+        }
+        
+        .wounds-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        
+        .wound-type {
+            text-align: center;
+        }
+        
+        .wound-type-label {
+            font-size: 10px;
+            font-weight: bold;
+            color: #e74c3c;
+            margin-bottom: 5px;
+        }
+        
+        .wound-boxes {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 2px;
+            max-width: 125px;
+            margin: 0 auto;
+        }
+        
+        .wound-box {
+            aspect-ratio: 1;
+            border: 2px solid #e74c3c;
+            border-radius: 2px;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: bold;
+            color: #e74c3c;
+        }
+        
+        /* TRACKER XP */
+        .xp-tracker {
+            background: white;
+            border: 3px solid #9c27b0;
+            border-radius: 10px;
+            padding: 12px;
+            margin-top: 12px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .xp-title {
+            font-weight: bold;
+            color: #9c27b0;
+            margin-bottom: 8px;
+            font-size: 13px;
+            text-align: center;
+        }
+        
+        .xp-content {
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+        }
+        
+        .xp-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            width: 100%;
+        }
+        
+        .xp-column {
+            text-align: center;
+        }
+        
+        .level-row {
+            margin-bottom: 5px;
+        }
+        
+        .level-header {
+            font-size: 10px;
+            font-weight: bold;
+            color: #9c27b0;
+            margin-bottom: 2px;
+        }
+        
+        .xp-boxes {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 2px;
+            max-width: 130px;
+            margin: 0 auto;
+        }
+        
+        .xp-box {
+            aspect-ratio: 1;
+            border: 1.5px solid #9c27b0;
+            border-radius: 2px;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 7px;
+            font-weight: bold;
+            color: #9c27b0;
+        }
+        
+        /* PASKI DO WYCIĘCIA */
+        .cutout-section {
+            margin-top: 30px;
+            padding: 20px;
+            background: white;
+            border: 3px dashed #333;
+            border-radius: 10px;
+        }
+        
+        .cutout-title {
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .cutout-subtitle {
+            font-size: 14px;
+            text-align: center;
+            color: #666;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .skill-strip {
+            background: white;
+            border: 2px solid #4fc3f7;
+            border-left: 4px solid #4fc3f7;
+            padding: 12px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        .skill-strip::before {
+            content: '✂';
+            position: absolute;
+            left: -20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 18px;
+            color: #999;
+        }
+        
+        .skill-name {
+            font-weight: bold;
+            font-size: 16px;
+            color: #333;
+        }
+        
+        .skill-bonus {
+            display: inline-block;
+            background: #4fc3f7;
+            color: white;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: bold;
+            margin-left: 8px;
+        }
+        
+        .skill-description {
+            font-size: 13px;
+            color: #666;
+            margin-top: 5px;
+        }
+        
+        .special-strip {
+            background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+            border: 3px solid #daa520;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 8px;
+            position: relative;
+        }
+        
+        .special-strip::before {
+            content: '✂';
+            position: absolute;
+            left: -20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 18px;
+            color: #999;
+        }
+        
+        .special-action-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #8b4513;
+            margin-bottom: 8px;
+        }
+        
+        .special-action-cost {
+            display: inline-block;
+            background: #8b4513;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-left: 8px;
+        }
+        
+        .special-action-description {
+            font-size: 14px;
+            color: #333;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .page {
+                margin: 0;
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- STRONA 1: SZABLON KARTY -->
+    <div class="page">
+        <div class="character-card">
+            <div class="card-header">
+                <div class="character-info">
+                    <div class="character-name fill-in-field">
+                        <span class="field-label">Imię Postaci</span>
+                    </div>
+                    <div class="character-title fill-in-field">
+                        <span class="field-label">Tytuł / Klasa</span>
+                    </div>
+                </div>
+                <div class="character-portrait">
+                    <span class="portrait-label">Portret</span>
+                    <div class="portrait-area"></div>
+                </div>
+            </div>
+            
+            <div class="stats-section">
+                <div class="stat-box">
+                    <div class="stat-label">Punkty Życia (PŻ)</div>
+                    <div class="stat-value-field"></div>
+                    <div class="stat-formula">__ + 2k10</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Punkty Akcji (PA)</div>
+                    <div class="stat-value-field"></div>
+                    <div class="stat-formula">na turę</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Poziom</div>
+                    <div class="stat-value-field"></div>
+                    <div class="stat-formula">aktualny</div>
+                </div>
+            </div>
+            
+            <div class="skills-section">
+                <h2 class="section-title">Umiejętności</h2>
+                <div class="skill-slot">← Wklej tutaj pasek umiejętności</div>
+                <div class="skill-slot">← Wklej tutaj pasek umiejętności</div>
+                <div class="skill-slot">← Wklej tutaj pasek umiejętności</div>
+            </div>
+            
+            <div class="special-action-slot">
+                ← Wklej tutaj pasek specjalnej akcji
+            </div>
+            
+            <div class="wounds-tracker">
+                <div class="wounds-title">💔 ZRANIENIA</div>
+                <div class="wounds-subtitle">Zamaluj ołówkiem otrzymane obrażenia (można wymazać po wyleczeniu)</div>
+                <div class="wounds-grid">
+                    <div class="wound-type">
+                        <div class="wound-type-label">RANY (5 PŻ każda)</div>
+                        <div class="wound-boxes">
+                            <div class="wound-box">5</div>
+                            <div class="wound-box">5</div>
+                            <div class="wound-box">5</div>
+                            <div class="wound-box">5</div>
+                            <div class="wound-box">5</div>
+                            <div class="wound-box">5</div>
+                            <div class="wound-box">5</div>
+                            <div class="wound-box">5</div>
+                            <div class="wound-box">5</div>
+                            <div class="wound-box">5</div>
+                        </div>
+                    </div>
+                    <div class="wound-type">
+                        <div class="wound-type-label">SINIAKI (1 PŻ każdy)</div>
+                        <div class="wound-boxes">
+                            <div class="wound-box">1</div>
+                            <div class="wound-box">1</div>
+                            <div class="wound-box">1</div>
+                            <div class="wound-box">1</div>
+                            <div class="wound-box">1</div>
+                            <div class="wound-box">1</div>
+                            <div class="wound-box">1</div>
+                            <div class="wound-box">1</div>
+                            <div class="wound-box">1</div>
+                            <div class="wound-box">1</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="xp-tracker">
+                <div class="xp-title">⭐ DOŚWIADCZENIE (zamaluj kwadracik po zdobyciu 1 PD)</div>
+                
+                <div class="xp-content">
+                    <div class="xp-grid">
+                        <div class="xp-column">
+                            <div class="level-row">
+                                <div class="level-header">Poziom 1 → 2</div>
+                                <div class="xp-boxes">
+                                    <div class="xp-box">1</div>
+                                    <div class="xp-box">2</div>
+                                    <div class="xp-box">3</div>
+                                    <div class="xp-box">4</div>
+                                    <div class="xp-box">5</div>
+                                    <div class="xp-box">6</div>
+                                    <div class="xp-box">7</div>
+                                    <div class="xp-box">8</div>
+                                    <div class="xp-box">9</div>
+                                    <div class="xp-box">10</div>
+                                </div>
+                            </div>
+                            
+                            <div class="level-row">
+                                <div class="level-header">Poziom 2 → 3</div>
+                                <div class="xp-boxes">
+                                    <div class="xp-box">1</div>
+                                    <div class="xp-box">2</div>
+                                    <div class="xp-box">3</div>
+                                    <div class="xp-box">4</div>
+                                    <div class="xp-box">5</div>
+                                    <div class="xp-box">6</div>
+                                    <div class="xp-box">7</div>
+                                    <div class="xp-box">8</div>
+                                    <div class="xp-box">9</div>
+                                    <div class="xp-box">10</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="xp-column">
+                            <div class="level-row">
+                                <div class="level-header">Poziom 3 → 4</div>
+                                <div class="xp-boxes">
+                                    <div class="xp-box">1</div>
+                                    <div class="xp-box">2</div>
+                                    <div class="xp-box">3</div>
+                                    <div class="xp-box">4</div>
+                                    <div class="xp-box">5</div>
+                                    <div class="xp-box">6</div>
+                                    <div class="xp-box">7</div>
+                                    <div class="xp-box">8</div>
+                                    <div class="xp-box">9</div>
+                                    <div class="xp-box">10</div>
+                                </div>
+                            </div>
+                            
+                            <div class="level-row">
+                                <div class="level-header">Poziom 4 → 5</div>
+                                <div class="xp-boxes">
+                                    <div class="xp-box">1</div>
+                                    <div class="xp-box">2</div>
+                                    <div class="xp-box">3</div>
+                                    <div class="xp-box">4</div>
+                                    <div class="xp-box">5</div>
+                                    <div class="xp-box">6</div>
+                                    <div class="xp-box">7</div>
+                                    <div class="xp-box">8</div>
+                                    <div class="xp-box">9</div>
+                                    <div class="xp-box">10</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STRONA 2: PASKI DO WYCIĘCIA -->
+    <div class="page">
+        <div class="cutout-section">
+            <div class="cutout-title">✂️ PASKI UMIEJĘTNOŚCI DO WYCIĘCIA ✂️</div>
+            <div class="cutout-subtitle">Wytnij wybrany pasek i przyklej go w odpowiednim polu na karcie postaci</div>
+            
+            <h3 style="margin-top: 30px; color: #4fc3f7;">UMIEJĘTNOŚCI - Niebieski (Elsa)</h3>
+            
+            <div class="skill-strip">
+                <span class="skill-name">Moc Lodu</span>
+                <span class="skill-bonus" style="background: #4fc3f7;">+4</span>
+                <div class="skill-description">Tworzenie lodu, zamrażanie, lodowe ataki</div>
+            </div>
+            
+            <div class="skill-strip">
+                <span class="skill-name">Królewskie Przywództwo</span>
+                <span class="skill-bonus" style="background: #4fc3f7;">+3</span>
+                <div class="skill-description">Przekonywanie, dyplomacja, inspirowanie innych</div>
+            </div>
+            
+            <div class="skill-strip">
+                <span class="skill-name">Lodowa Ochrona</span>
+                <span class="skill-bonus" style="background: #4fc3f7;">+2</span>
+                <div class="skill-description">Tworzenie tarczy, unikanie ataków</div>
+            </div>
+            
+            <h3 style="margin-top: 30px; color: #8b4513;">UMIEJĘTNOŚCI - Brązowy (Kristoff)</h3>
+            
+            <div class="skill-strip" style="border-color: #8b4513; border-left-color: #8b4513;">
+                <span class="skill-name">Siła</span>
+                <span class="skill-bonus" style="background: #8b4513;">+3</span>
+                <div class="skill-description">Podnoszenie, przesuwanie, niszczenie przeszkód</div>
+            </div>
+            
+            <div class="skill-strip" style="border-color: #8b4513; border-left-color: #8b4513;">
+                <span class="skill-name">Wspinaczka</span>
+                <span class="skill-bonus" style="background: #8b4513;">+3</span>
+                <div class="skill-description">Wspinanie się po skałach, lodzie, stromych zboczach</div>
+            </div>
+            
+            <div class="skill-strip" style="border-color: #8b4513; border-left-color: #8b4513;">
+                <span class="skill-name">Górska Wiedza</span>
+                <span class="skill-bonus" style="background: #8b4513;">+2</span>
+                <div class="skill-description">Znajdowanie ścieżek, orientacja w terenie</div>
+            </div>
+            
+            <h3 style="margin-top: 30px; color: #795548;">UMIEJĘTNOŚCI - Ciemnobrązowy (Sven)</h3>
+            
+            <div class="skill-strip" style="border-color: #795548; border-left-color: #795548;">
+                <span class="skill-name">Kopnięcie Racicami</span>
+                <span class="skill-bonus" style="background: #795548;">+3</span>
+                <div class="skill-description">Potężny atak kopytami (1k8 obrażeń)</div>
+            </div>
+            
+            <div class="skill-strip" style="border-color: #795548; border-left-color: #795548;">
+                <span class="skill-name">Szybki Bieg</span>
+                <span class="skill-bonus" style="background: #795548;">+4</span>
+                <div class="skill-description">Sprint, uniki, pościgi</div>
+            </div>
+            
+            <div class="skill-strip" style="border-color: #795548; border-left-color: #795548;">
+                <span class="skill-name">Zwierzęcy Instynkt</span>
+                <span class="skill-bonus" style="background: #795548;">+2</span>
+                <div class="skill-description">Wyczuwanie niebezpieczeństwa, tropienie</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- STRONA 3: SPECJALNE AKCJE DO WYCIĘCIA -->
+    <div class="page">
+        <div class="cutout-section">
+            <div class="cutout-title">✂️ SPECJALNE AKCJE DO WYCIĘCIA ✂️</div>
+            <div class="cutout-subtitle">Wytnij wybraną akcję i przyklej ją w żółtym polu na karcie postaci</div>
+            
+            <div class="special-strip">
+                <div class="special-action-title">
+                    ⚡ Lodowa Burza
+                    <span class="special-action-cost">3 PA</span>
+                </div>
+                <div class="special-action-description">
+                    Zaatakuj wszystkich wrogów na raz (1k8 obrażeń każdemu) lub stwórz wielką konstrukcję lodową
+                </div>
+            </div>
+            
+            <div class="special-strip">
+                <div class="special-action-title">
+                    ⚡ Potężne Uderzenie
+                    <span class="special-action-cost">2 PA</span>
+                </div>
+                <div class="special-action-description">
+                    Zadaj 2k6 obrażeń lub zniszcz dużą przeszkodę
+                </div>
+            </div>
+            
+            <div class="special-strip">
+                <div class="special-action-title">
+                    ⚡ Szarża
+                    <span class="special-action-cost">2 PA</span>
+                </div>
+                <div class="special-action-description">
+                    Pędź naprzód i zrób kopnięcie z bonusem +2 (2k6 obrażeń)
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 40px; text-align: center; color: #666;">PUSTE PASKI - DO WŁASNYCH UMIEJĘTNOŚCI</h3>
+            <p style="text-align: center; color: #888; font-size: 12px; margin-bottom: 20px;">
+                Możesz wydrukować tę stronę wielokrotnie i wypełnić puste paski własnymi umiejętnościami
+            </p>
+            
+            <div class="skill-strip">
+                <span class="skill-name">_______________________</span>
+                <span class="skill-bonus" style="background: #4fc3f7;">+__</span>
+                <div class="skill-description">_________________________________________________</div>
+            </div>
+            
+            <div class="skill-strip">
+                <span class="skill-name">_______________________</span>
+                <span class="skill-bonus" style="background: #4fc3f7;">+__</span>
+                <div class="skill-description">_________________________________________________</div>
+            </div>
+            
+            <div class="skill-strip">
+                <span class="skill-name">_______________________</span>
+                <span class="skill-bonus" style="background: #4fc3f7;">+__</span>
+                <div class="skill-description">_________________________________________________</div>
+            </div>
+            
+            <div class="special-strip">
+                <div class="special-action-title">
+                    ⚡ _______________________
+                    <span class="special-action-cost">__ PA</span>
+                </div>
+                <div class="special-action-description">
+                    _________________________________________________________________
+                </div>
+            </div>
+            
+            <div class="special-strip">
+                <div class="special-action-title">
+                    ⚡ _______________________
+                    <span class="special-action-cost">__ PA</span>
+                </div>
+                <div class="special-action-description">
+                    _________________________________________________________________
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
