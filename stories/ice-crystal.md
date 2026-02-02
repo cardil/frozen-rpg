@@ -197,7 +197,56 @@
 
 ### 📖 CZYTAJ GRACZOM:
 
-*"Wchodzicie do jaskini. Ściany połyskują lodem jak tysiące diamentów. Jest zimno - zimniej niż gdziekolwiek wcześniej. Po kilku metrach korytarz rozszerza się i widzicie przed sobą..."*
+*"Wchodzicie do jaskini. Ściany połyskują lodem jak tysiące diamentów. Jest zimno - zimniej niż gdziekolwiek wcześniej."*
+
+*"Po kilku metrach zauważacie boczne przejście. Słychać stamtąd dziwne stukanie i chichot. Na ścianie przy wejściu ktoś wydrapał napis: 'KOPALNIA - NIE WCHODZIĆ!'"*
+
+**💡 DLA MG:** Gracze mogą zignorować boczne przejście i iść dalej (przejdź do Labiryntu Lodu) lub zbadać kopalnię (OPCJONALNA WALKA poniżej).
+
+---
+
+### OPCJONALNA WALKA: Koboldy w Kopalni
+
+**📖 CZYTAJ (jeśli gracze wchodzą do kopalni):**
+
+*"Wchodzicie do małej, bocznej jaskini. To stara kopalnia! Wszędzie leżą stare narzędzia i kawałki błyszczących minerałów. W centrum widzicie trzy małe postaci - chude, zielonoskóre stwory z wielkimi uszami i długimi nosami."*
+
+*"'Złodzieje! Złodzieje przyszli kraść nasze skarby!' - wrzeszczy jeden z nich, chwytając kijek. 'Bijemy ich! Bijemy!' - pozostałe dołączają do wrzasków."*
+
+**Gracze mogą:**
+- **Walczyć** z koboldami
+- **Negocjować** (test PT 10 - Królewskie Przywództwo Elsy lub Górska Wiedza Kristoffa - "koboldy lubią handlować")
+- **Uciec** (koboldy są zbyt wolne, by gonić)
+
+**Jeśli NEGOCJACJE - SUKCES:**
+📖 *"Największy kobold podnosi łapkę. 'Czekajcie! Wy nie chcecie naszych skarbów?' Gdy wyjaśniacie, że szukacie złodzieja kryształu, koboldy się uspokajają. 'Ach! Ten wysoki człowiek z niebieską butelką! Przeszedł przez naszą kopalnię bez pytania! Nieuprzejmy! Damy wam coś, żebyście go złapali!'"*
+
+**Nagroda za negocjacje:** **2 PD** + **Kilof Koboldów** (przedmiot: +2 do niszczenia przeszkód, permanentny)
+
+---
+
+**Jeśli WALKA:**
+
+**3 Koboldy Górnicze**
+- **PŻ każdego:** 5
+- **Atak:** +1, 1k4 obrażeń (kijki i kamienie)
+- **PT uników:** 9
+- **SPECJALNE:** Koboldy zawsze atakują razem tego samego gracza
+
+**💡 DLA MG:**
+- Koboldy są głośne i chaotyczne, ale nie bardzo groźne
+- Krzyczą zabawne obelgi: *"Wielka głowa! Brzydkie buty! Pachnie rybą!"*
+- Gdy giną: *"Kobold piszczy 'Au!' i ucieka w głąb kopalni!"* (nie giną naprawdę - to gra dla dzieci)
+
+**Nagroda za walkę:** **1 PD za każdego kobolda** = 3 PD
+
+**Po walce:** Gracze mogą przeszukać kopalnię i znaleźć **Błyszczący Klejnot** (przedmiot: sprzedaj w mieście za 5 złotych monet) oraz **Stare Narzędzia** (+1 do jednego testu Siły lub Wspinaczki).
+
+---
+
+### 📖 CZYTAJ GRACZOM (po kopalni lub jeśli pominięto):
+
+*"Idziecie dalej głównym korytarzem. Po kilku minutach korytarz rozszerza się i widzicie przed sobą..."*
 
 *"Labirynt. Wysokie, przezroczyste ściany lodu tworzą skomplikowany układ przejść. Niektóre ściany wyglądają na cienkie, inne grube jak mur. W oddali, gdzieś w centrum, widzicie to światło - pulsujące, niebieskie, hipnotyzujące."*
 
