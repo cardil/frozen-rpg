@@ -1,5 +1,8 @@
 # Przygoda w Arendelle: Tajemnica Lodowego Kryształu
 
+> **⚠️ WYMAGANE POSTACIE:** Ta przygoda została zaprojektowana dla **Elsy**, **Svena** i **Kristoffa**.
+> Wyzwania są dostosowane do ich umiejętności. W przyszłości może zostać rozszerzona o inne postacie.
+
 ## WPROWADZENIE DO PRZYGODY
 
 ### 📖 CZYTAJ GRACZOM:
@@ -29,7 +32,7 @@
 
 **📖 CZYTAJ:** *"Podchodzicie do kupca owocami. Mężczyzna trzęsie się ze strachu, jego owoce są pokryte lodem. 'P-proszę... ja nic nie wiem!' - jąka się, ale jego oczy zdradzają, że coś widział."*
 
-**Test:** PT 10, Królewskie Przywództwo Elsy (lub inna umiejętność społeczna)
+**Test:** PT 8, Królewskie Przywództwo Elsy (lub inna umiejętność społeczna)
 
 **Jeśli SUKCES:** 
 📖 *"Kupiec uspokaja się widząc waszą życzliwość. 'Dobrze... widziałem coś dziś rano, przed świtem. Postać w ciemnym płaszczu z kapturem. Dotknęła fontanny, a ta natychmiast zamarzła! Potem ta osoba pobiegła na północ, w stronę gór. Miała ze sobą... coś świecącego. Niebieski blask.'"*
@@ -45,7 +48,7 @@
 
 **📖 CZYTAJ:** *"Fontanna wygląda jakby ktoś ją pokrył grubą warstwą lodu w ułamku sekundy. Woda jest zamrożona w połowie wyskoku. Ale to nie jest zwykły lód - pulsuje on słabym, niebieskim światłem. To definitywnie magia, ale inna niż moc Elsy."*
 
-**Test:** PT 12, Moc Lodu Elsy
+**Test:** PT 10, Moc Lodu Elsy
 
 **Jeśli SUKCES:**
 📖 *"Elsa dotyka lodu i natychmiast wyczuwa obcą magię. To moc pochodząca z... kryształu! Wizja błyska przed jej oczami - widzi starożytny, niebieski kryształ pulsujący mocą. To nie jest naturalna magia lodu, to coś dużo starszego i dzikszego."*
@@ -61,7 +64,7 @@
 
 **📖 CZYTAJ:** *"Sven, ty wyczuwasz coś nosem. Na ziemi, w cienkiej warstwie szronu, widać ślady stóp. Prowadzą na północ, poza miasto. Pachną... magią i czymś jeszcze. Strachem?"*
 
-**Test:** PT 11, Zwierzęcy Instynkt Svena
+**Test:** PT 9, Zwierzęcy Instynkt Svena
 
 **Jeśli SUKCES:**
 📖 *"Sven podąża za tropem przez chwilę. Ślady są świeże, może 2-3 godziny. Ktokolwiek to był, bardzo się spieszył i często się potykał. Trop prowadzi wprost do Lodowej Przełęczy - niebezpiecznego górskiego przejścia."*
@@ -104,7 +107,7 @@
 
 **📖 CZYTAJ:** *"Ścieżka nagle urywa się. Przed wami pionowa ściana lodowca, wysokości prawie 20 metrów. Jest śliska i niebezpieczna. Musicie znaleźć sposób, by wszyscy dostali się na górę."*
 
-**Test:** PT 13, Wspinaczka Kristoffa LUB Moc Lodu Elsy
+**Test:** PT 10, Wspinaczka Kristoffa LUB Moc Lodu Elsy
 
 **Jeśli Kristoff (Wspinaczka) - SUKCES:**
 📖 *"Kristoff z wprawą wbija siekierę w lód, znajduje najmniejsze szczeliny i punkty zaczepienia. Z linami i dużą ostrożnością pomaga wszystkim wspiąć się bezpiecznie na szczyt. Jego górskie doświadczenie ratuje was przed upadkiem!"*
@@ -123,7 +126,7 @@
 
 **📖 CZYTAJ:** *"Śnieżna burza staje się coraz silniejsza. To definitywnie dzieło Lodowego Kryształu - śnieg wiruje w nienaturalnych kształtach, oślepiając was i utrudniając oddychanie. Jeśli nic nie zrobicie, możecie zbłądzić lub się zamrozić!"*
 
-**Test:** PT 14, Moc Lodu Elsy
+**Test:** PT 11, Moc Lodu Elsy
 
 **Jeśli SUKCES:**
 📖 *"Elsa koncentruje się i wyciąga dłonie. Jej własna magia lodu odpycha burzę, tworząc wokół was spokojną, cichą strefę. Możecie teraz bezpiecznie iść naprzód, chronionym przez kopułę ciepłego powietrza."*
@@ -139,7 +142,7 @@
 
 **📖 CZYTAJ:** *"Ogromne głazy, każdy wielkości wozu, blokują wąski przesmyk. Nie ma innej drogi - musicie przejść tędy. Skały są częściowo zamrożone, co czyni je jeszcze cięższymi."*
 
-**Test:** PT 12, Siła Kristoffa
+**Test:** PT 10, Siła Kristoffa
 
 **Jeśli SUKCES:**
 📖 *"Kristoff zakasuje rękawy. Z pomrukiem wysiłku zaczyna przesuwać pierwszy głaz. Jego mięśnie napinają się, ale po chwili kamień ustępuje! Jeden po drugim, Kristoff przepycha wszystkie głazy, tworząc przejście dla drużyny."*
@@ -208,7 +211,7 @@
 
 **Gracze mogą wybrać JEDNĄ metodę:**
 
-**OPCJA A - Moc Lodu Elsy (PT 13)**
+**OPCJA A - Moc Lodu Elsy (PT 10)**
 
 **Jeśli SUKCES:**
 📖 *"Elsa wyciąga dłonie i czuje połączenie z lodem. Rozkazuje ścianom - i one słuchają! Lodowe mury rozstępują się przed wami jak kurtyna, tworząc prostą ścieżkę do centrum."*
@@ -218,7 +221,7 @@
 
 ---
 
-**OPCJA B - Górska Wiedza Kristoffa (PT 14)**
+**OPCJA B - Górska Wiedza Kristoffa (PT 11)**
 
 **Jeśli SUKCES:**
 📖 *"Kristoff analizuje strukturę labiryntu jak doświadczony wspinacz. 'Tutaj! Ta ściana ma pęknięcia, oznacza to ścieżkę wodną... idźcie za mną!' Prowadzi was bezpiecznie skomplikowaną, ale pewną drogą."*
@@ -228,7 +231,7 @@
 
 ---
 
-**OPCJA C - Szybki Bieg Svena (PT 12)**
+**OPCJA C - Szybki Bieg Svena (PT 10)**
 
 **Jeśli SUKCES:**
 📖 *"Sven ryczy i zaczyna galopować! Wszyscy wsiadają na niego i pędzicie przez labirynt, lawirując między zamykającymi się ścianami w ostatniej chwili. To szalone, ale działa!"*
@@ -263,9 +266,9 @@
 **STATYSTYKI GOLEMA:**
 - **PŻ:** 30
 - **Atak Lodowymi Pięściami:** +4, 2k6 obrażeń
-- **Zamrażający Podmuch** (co 2 tury): wszyscy rzucają k20+Lodowa Ochrona/Szybki Bieg, PT 13, inaczej 1k8 obrażeń i -2 do następnej akcji
-- **PT uników:** 13
-- **SŁABY PUNKT:** Kryształ na piersi (PT 16, można trafić tylko specjalną akcją, natychmiastowo 10 obrażeń)
+- **Zamrażający Podmuch** (co 2 tury): wszyscy rzucają k20+Lodowa Ochrona/Szybki Bieg, PT 10, inaczej 1k6 obrażeń i -1 do następnej akcji
+- **PT uników:** 11
+- **SŁABY PUNKT:** Kryształ na piersi (PT 13, można trafić tylko specjalną akcją, natychmiastowo 10 obrażeń)
 
 **💡 DLA MG - Prowadzenie walki:**
 
@@ -296,7 +299,7 @@
 
 *"Elsa, musisz bezpiecznie zamknąć kryształ z powrotem w jego magicznym pojemniku. To wymaga precyzyjnej kontroli..."*
 
-**Test:** PT 15, Moc Lodu Elsy
+**Test:** PT 11, Moc Lodu Elsy
 
 **Jeśli SUKCES:**
 📖 *"Elsa podchodzi powoli do kryształu. Wyciąga obie dłonie i jej moc lodu oplot kryształ delikatnie, jak jedwabne nici. Kryształ opiera się, pulsuje, próbuje uciec - ale Elsa jest silniejsza. Z łagodnym dźwiękiem kryształ osadza się w kamiennym pojemniku, który Rorik przyniósł. Niebieskie światło gaśnie. Jest bezpiecznie."*
@@ -351,10 +354,10 @@
 |  Sytuacja   |  Punkty   | Obrażenia | Nagroda |
 |             | Trudności |   wroga   |         |
 |-------------|-----------|-----------|---------|
-| Zwykły wróg |    10     |    1k6    |    1    |
-| Trudny wróg |    13     |    1k8    |    2    |
-| Boss        |    15+    |    2k6    |    3    |
-| Wyzwanie    |   10-15   |     -     |    1    |
+| Zwykły wróg |     9     |    1k6    |    1    |
+| Trudny wróg |    11     |    1k8    |    2    |
+| Boss        |    11     |    2k6    |    3    |
+| Wyzwanie    |    8-11   |     -     |    1    |
 | Etap        |     -     |     -     |    2    |
 
 **Łącznie PD w przygodzie:** ~15-20 (wystarczy na awans do poziomu 2 i połowę drogi do poziomu 3!)

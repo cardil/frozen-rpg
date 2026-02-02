@@ -37,6 +37,30 @@ Każda postać ma **Punkty Akcji** które odnawiają się na początku każdej t
 **Obrażenia:** Według broni/umiejętności (np. 1k6, 1k8, 2k6)
 **Koszt:** 1 PA za każdy atak
 
+### Podstawowe Obrażenia
+
+Każda postać może wykonać atak wręcz lub improwizowaną bronią:
+
+- **Standardowe obrażenia:** 1k6
+- Niektóre postacie mogą mieć **zwiększone** lub **zmniejszone** obrażenia podstawowe - sprawdź kartę postaci
+- **Umiejętności z podanymi obrażeniami** (np. Szermierka 1k8) - używaj podanych wartości zamiast podstawowych
+
+## Akcje Ładowane
+
+Niektóre umiejętności działają jako "ładunek" - wydajesz PA teraz, a efekt aktywuje się później:
+
+**Jak to działa:**
+1. W swojej turze wydajesz PA na akcję ładowaną
+2. Efekt "czeka" na odpowiedni moment
+3. Gdy warunek się spełni (np. wróg Cię zaatakuje), efekt się aktywuje automatycznie
+4. Po użyciu ładunek znika - musisz go ponownie naładować
+
+**Przykłady akcji ładowanych:**
+- **Rozsypanie się (Olaf)** - następny atak na Ciebie pudłuje
+- **Kamienna Skóra (Baltazar)** - następny atak na Ciebie zadaje połowę obrażeń
+
+**Ważne:** Możesz mieć tylko jeden aktywny ładunek naraz. Jeśli naładujesz nową akcję, poprzednia przepada.
+
 ## Poziomy Trudności (dla Mistrza Gry)
 
 - **Łatwe:** 8

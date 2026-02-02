@@ -1,11 +1,12 @@
 # 🦌 SVEN - Wierny Renifer
 
-**Punkty Życia:** 24 + 2k10 (rzuć przy tworzeniu postaci)  
-**Punkty Akcji:** 3 (odnawiają się co turę)  
+**Punkty Życia:** 24 + 2k10 (rzuć przy tworzeniu postaci)
+**Punkty Akcji:** 3 (odnawiają się co turę)
 **Poziom:** 1 | **Doświadczenie:** 0/10
+**Obrażenia podstawowe:** 1k8 (postać bojowa)
 
 **Umiejętności:**
-- **Kopnięcie Racicami** (+3 do rzutu) - Potężny atak kopytami (1k8 obrażeń)
+- **Kopnięcie Racicami** (+3 do rzutu) - Potężny atak kopytami
 - **Szybki Bieg** (+4 do rzutu) - Sprint, uniki, pościgi
 - **Zwierzęcy Instynkt** (+2 do rzutu) - Wyczuwanie niebezpieczeństwa, tropienie
 
